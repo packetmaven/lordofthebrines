@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "member": "rule_engine",
+  "feature_importance": {
+    "suspicious_opcode_ratio": 0.22750000000000004,
+    "entropy": 0.15083333333333335,
+    "has_modules": 0.135,
+    "has_functions": 0.10833333333333334,
+    "max_depth": 0.08833333333333333,
+    "compression_ratio": 0.07583333333333334,
+    "printable_ratio": 0.06333333333333334,
+    "opcode_count": 0.05333333333333334,
+    "byte_diversity": 0.037500000000000006,
+    "object_count": 0.027500000000000004,
+    "null_byte_ratio": 0.018333333333333333,
+    "high_bit_ratio": 0.014166666666666668
+  },
+  "ensemble_weights": {
+    "rule_engine": 2.4,
+    "logistic": 0.8,
+    "ml_detector": 0.5,
+    "bayesian_detector": 0.4,
+    "yara": 0.6
+  },
+  "seed": 20261218
+}
